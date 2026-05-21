@@ -1,0 +1,6 @@
+
+{
+  "name": "ThumbAI Premium Generator",
+  "description": "A high-end AI-powered thumbnail generator using Gemini 2.5 Flash Image. Create cinematic, professional thumbnails for YouTube, Instagram, and more with glassmorphism UI and fluid GSAP animations.",
+  "requestFramePermissions": []
+}
